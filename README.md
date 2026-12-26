@@ -59,7 +59,7 @@ sequenceDiagram
 
 | Layer | Technology |
 | :--- | :--- |
-| **Language** | Java 25 |
+| **Language** | Java 21 |
 | **Backend Framework** | Spring Boot 3.5.16 |
 | **Service Discovery** | Spring Cloud Netflix Eureka |
 | **API Gateway** | Spring Cloud Gateway (with CORS) |
@@ -155,14 +155,3 @@ online-shopping-microservices/
 cd backend
 docker compose up --build
 ```
-
----
-
-## Demo Login Credentials
-
-Seeded automatically on startup by `user-service`:
-
-| Portal | Email | Password | Role |
-| :--- | :--- | :--- | :--- |
-| **User Login** | `user@ecommerce.com` | `user123` | `USER` |
-| **Admin Login** | `admin@ecommerce.com` | `admin123` | `ADMIN` |
